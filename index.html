@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dodda Vinod — Graphic Designer</title>
+<meta name="claude:search" content="A graphic designer's portfolio website told as a scrolling story in six chapters. Visitors read an introduction, browse featured branding case studies and a filterable project grid, see work experience with company logos, and reach a contact page. Warm cream background with soft gradients, frosted-glass cards, serif headlines and playful design-tool animations.">
+
+<meta name="description" content="Dodda Vinod, graphic designer in Hyderabad, India, with 4.5+ years of experience across branding, marketing creative and UI design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true" data-parallax="-0.06"><i></i><i></i><i></i></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cursor-view" aria-hidden="true"><span>View</span></div>
+
+<header class="nav">
+  <a href="#top" class="logo" aria-label="Dodda Vinod, back to top">DV<span>.</span></a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="contact.html" class="nav-cta">Let's talk</a>
+  </nav>
+</header>
+
+
+<main>
+
+  <!-- ===== 01 · INTRO ===== -->
+  <section class="hero chapter" id="top">
+    <!-- Animated background: design-tool motifs -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="bg-grid"></div>
+      <span class="crop tl"></span><span class="crop tr"></span><span class="crop bl"></span><span class="crop br"></span>
+
+      <div class="art" data-parallax="0.12" data-mouse="18">
+      <!-- Pen tool: a bezier curve that draws itself, with anchors and handles -->
+      <svg class="pen" viewBox="0 0 600 400">
+        <g class="handles">
+          <line x1="40" y1="300" x2="160" y2="70"/><circle cx="160" cy="70" r="5"/>
+          <line x1="300" y1="70" x2="360" y2="330"/><circle cx="300" cy="70" r="5"/><circle cx="360" cy="330" r="5"/>
+          <line x1="570" y1="110" x2="520" y2="360"/><circle cx="520" cy="360" r="5"/>
+        </g>
+        <path class="curve" pathLength="1000" d="M40 300 C160 70 300 70 330 200 S520 360 570 110"/>
+        <g class="anchors">
+          <rect x="34" y="294" width="12" height="12"/>
+          <rect x="324" y="194" width="12" height="12"/>
+          <rect x="564" y="104" width="12" height="12"/>
+        </g>
+      </svg>
+
+      <!-- Selection box around a shape, with a moving cursor -->
+      <div class="float sel">
+        <svg viewBox="0 0 140 140">
+          <circle cx="70" cy="70" r="44" class="sel-shape"/>
+          <rect x="16" y="16" width="108" height="108" class="sel-box"/>
+          <g class="sel-handles">
+            <rect x="11" y="11" width="10" height="10"/><rect x="65" y="11" width="10" height="10"/><rect x="119" y="11" width="10" height="10"/>
+            <rect x="11" y="65" width="10" height="10"/><rect x="119" y="65" width="10" height="10"/>
+            <rect x="11" y="119" width="10" height="10"/><rect x="65" y="119" width="10" height="10"/><rect x="119" y="119" width="10" height="10"/>
+          </g>
+        </svg>
+      </div>
+      <svg class="float cursor" viewBox="0 0 24 24"><path d="M3 2l7.5 19 2.6-7.9L21 10.5z"/></svg>
+
+      <!-- Floating shapes and swatches -->
+      <div class="float tri"></div>
+      <div class="float sq"></div>
+      <div class="float ring"></div>
+      <div class="float swatches"><i></i><i></i><i></i></div>
+      <div class="float type">Aa</div>
+      </div>
+    </div>
+
+    <h1 data-split data-split-now>Visual stories<br>that build <em>brands.</em></h1>
+    <div class="hero-foot">
+      <p class="lead">Hi, I'm <strong>Dodda Vinod</strong>, a graphic designer in Hyderabad, India. For 4.5+ years I've designed brand identities, marketing campaigns and UI that turn business goals into clear, memorable visuals.</p>
+      <div class="cta-row">
+        <a href="#work" class="btn btn-primary" data-magnetic>See my work <span class="arrow">→</span></a>
+        <a href="files/Dodda-Vinod-Resume.pdf" class="btn btn-accent" download data-magnetic>Download résumé <span class="arrow arrow-down">↓</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Brand Identity</span><span>✦</span><span>UI Design</span><span>✦</span><span>Packaging</span><span>✦</span><span>Social Media</span><span>✦</span><span>Print &amp; Editorial</span><span>✦</span><span>Presentations</span><span>✦</span>
+      <span>Brand Identity</span><span>✦</span><span>UI Design</span><span>✦</span><span>Packaging</span><span>✦</span><span>Social Media</span><span>✦</span><span>Print &amp; Editorial</span><span>✦</span><span>Presentations</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- ===== 02 · WHO I AM ===== -->
+  <section class="section manifesto chapter" id="intro">
+    <span class="kicker" data-reveal>02 — Who I am</span>
+    <p class="scrub" data-scrub>I'm a graphic designer with a Fine Arts background and a simple belief: good design is clear thinking made visible. I turn briefs into brand identities, campaigns and interfaces that help businesses look the way they want to be seen.</p>
+
+    <!-- Quick facts for recruiters -->
+    <dl class="facts" data-stagger="0.07" data-cols="4">
+      <div class="fact glass"><dt>Role</dt><dd>Graphic Designer</dd></div>
+      <div class="fact glass"><dt>Based in</dt><dd>Hyderabad, India</dd></div>
+      <div class="fact glass"><dt>Education</dt><dd>BFA, Applied Arts</dd></div>
+      <div class="fact glass"><dt>Status</dt><dd><span class="dot"></span> Open to full-time</dd></div>
+    </dl>
+  </section>
+
+  <!-- ===== 03 · APPROACH ===== -->
+  <section id="services" class="section chapter">
+    <div data-reveal>
+      <span class="kicker">03 — Approach</span>
+      <h2 data-split>What I do</h2>
+    </div>
+    <div class="services" data-stagger="0.08" data-cols="4">
+      <div class="service glass">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l6 8-6 10-6-10z"/><circle cx="12" cy="12.5" r="2"/><path d="M12 3v7.5"/></svg></span>
+        <h3>Branding &amp; Identity</h3>
+        <p>Logos, brand books, guidelines and collateral that keep every touchpoint consistent.</p>
+      </div>
+      <div class="service glass">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18"/><path d="M6 6.5h.01M8.5 6.5h.01"/><rect x="6.5" y="12" width="5" height="5" rx="1"/><path d="M14 13h4M14 16h3"/></svg></span>
+        <h3>UI Design</h3>
+        <p>Web and app interfaces, UI assets and product visuals designed in Figma.</p>
+      </div>
+      <div class="service glass">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5v3a1 1 0 0 0 1 1h3l8 4.5v-14l-8 4.5H4a1 1 0 0 0-1 1z"/><path d="M18.5 9a4.5 4.5 0 0 1 0 6"/><path d="M7 14.5l1.5 5"/></svg></span>
+        <h3>Marketing Creative</h3>
+        <p>Social media campaigns, carousels, ads, presentations and explainer content.</p>
+      </div>
+      <div class="service glass">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5"/><path d="M12 12v9"/><path d="M8 5.25l8 4.5"/></svg></span>
+        <h3>Print &amp; Packaging</h3>
+        <p>Magazines, brochures, posters and packaging that work on the shelf and in hand.</p>
+      </div>
+    </div>
+
+    <!-- How I work: four connected steps; a light travels along the track and
+         highlights each one in turn. Hover, tap or tab to a step to jump to it. -->
+    <div class="process">
+      <div class="process-head" data-reveal>
+        <h3 class="process-title">How I work</h3>
+        <p class="process-hint">Hover or tap a step</p>
+      </div>
+      <div class="flow" data-flow>
+        <div class="flow-track" aria-hidden="true"><i class="flow-fill"></i><span class="flow-dot"></span></div>
+        <ol class="steps" data-stagger="0.1" data-cols="4">
+          <li class="step" tabindex="0">
+            <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/><path d="M8.5 9a3 3 0 0 1 2.5-1.5"/></svg></span>
+            <h4>Discover</h4><p>Understand the business, the audience and the goal behind every brief.</p>
+          </li>
+          <li class="step" tabindex="0">
+            <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></span>
+            <h4>Define</h4><p>Turn insights into a clear direction: moodboards, type and colour systems.</p>
+          </li>
+          <li class="step" tabindex="0">
+            <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4.2L15.5 5.5a2.1 2.1 0 0 1 3 3L8.2 18.8z"/><path d="M13.5 7.5l3 3"/><path d="M14 20h6"/></svg></span>
+            <h4>Design</h4><p>Explore, iterate and refine until every detail earns its place.</p>
+          </li>
+          <li class="step" tabindex="0">
+            <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7 2.5 2.5 7z"/><path d="M21 3L10 13"/></svg></span>
+            <h4>Deliver</h4><p>Hand over production-ready files and guidelines that keep the brand consistent.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 04 · WORK ===== -->
+  <section id="work" class="section chapter">
+    <div class="work-intro" data-reveal>
+      <span class="kicker">04 — Work</span>
+      <h2 data-split>My Works</h2>
+      <p class="sub">Three projects I'm proud of, told as short case studies, followed by the full collection.</p>
+    </div>
+
+    <!-- Featured case studies -->
+    <div class="features">
+      <article class="feature" data-reveal>
+        <a class="feature-media" href="https://www.behance.net/gallery/252627231/Cantellat-Brand-Book" target="_blank" rel="noopener" data-cursor="View" data-tilt>
+          <span class="feature-img" data-parallax-inner><img src="images/cantellat-brand-book.jpg" alt="Cantellat brand book cover" loading="lazy"></span>
+        </a>
+        <div class="feature-body">
+          <span class="feature-no" aria-hidden="true">01</span>
+          <span class="kicker">Brand identity · Company profile</span>
+          <h3>Cantellat Brand Book</h3>
+          <p>A company profile and brand book for Cantellat Solutions, an AI-native execution company that turns strategic vision into measurable business outcomes. The design reflects Cantellat's premium positioning through a clean, modern, enterprise-focused identity built around innovation, scalability and global impact.</p>
+          <ul class="tags"><li>Brand book</li><li>Company profile</li><li>Visual identity</li></ul>
+          <div class="tools-used"><span class="tu-label">Tools</span><span class="tu"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#001E36"/><text x="24" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="21" fill="#31A8FF">Ps</text></svg>Photoshop</span><span class="tu"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#330000"/><text x="24" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="21" fill="#FF9A00">Ai</text></svg>Illustrator</span></div>
+          <a class="btn btn-primary" href="https://www.behance.net/gallery/252627231/Cantellat-Brand-Book" target="_blank" rel="noopener" data-magnetic>View case study <span class="arrow">↗</span></a>
+        </div>
+      </article>
+
+      <article class="feature flip" data-reveal>
+        <a class="feature-media" href="https://www.behance.net/gallery/249132693/MILLET-BANK" target="_blank" rel="noopener" data-cursor="View" data-tilt>
+          <span class="feature-img" data-parallax-inner><img src="images/millet-bank.png" alt="Millet Bank branding and packaging" loading="lazy"></span>
+        </a>
+        <div class="feature-body">
+          <span class="feature-no" aria-hidden="true">02</span>
+          <span class="kicker">Branding · Packaging</span>
+          <h3>Millet Bank</h3>
+          <p>A purpose-driven brand reviving the heritage of millets through sustainable living, community empowerment and mindful nutrition. A complete branding system crafted with earthy aesthetics, clean layouts and impactful storytelling.</p>
+          <ul class="tags"><li>Logo identity</li><li>Packaging</li><li>Social media</li><li>Print &amp; merchandise</li></ul>
+          <div class="tools-used"><span class="tu-label">Tools</span><span class="tu"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#001E36"/><text x="24" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="21" fill="#31A8FF">Ps</text></svg>Photoshop</span><span class="tu"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#330000"/><text x="24" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="21" fill="#FF9A00">Ai</text></svg>Illustrator</span></div>
+          <a class="btn btn-primary" href="https://www.behance.net/gallery/249132693/MILLET-BANK" target="_blank" rel="noopener" data-magnetic>View case study <span class="arrow">↗</span></a>
+        </div>
+      </article>
+
+      <article class="feature" data-reveal>
+        <a class="feature-media" href="https://www.behance.net/gallery/252633525/INFRATECH-INSIGHTS" target="_blank" rel="noopener" data-cursor="View" data-tilt>
+          <span class="feature-img" data-parallax-inner><img src="images/infratech-brand.jpg" alt="InfraTech Insights brand identity guidelines cover" loading="lazy"></span>
+        </a>
+        <div class="feature-body">
+          <span class="feature-no" aria-hidden="true">03</span>
+          <span class="kicker">Branding · Guidelines</span>
+          <h3>InfraTech Insights</h3>
+          <p>Brand identity guidelines for InfraTech Insights, built around its line "Building Knowledge. Inspiring Innovation." The guide sets out how the visual identity is applied, so every touchpoint stays clear and consistent.</p>
+          <ul class="tags"><li>Brand guidelines</li><li>Visual identity</li><li>Branding</li></ul>
+          <div class="tools-used"><span class="tu-label">Tools</span><span class="tu"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#330000"/><text x="24" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="21" fill="#FF9A00">Ai</text></svg>Illustrator</span><span class="tu"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#001E36"/><text x="24" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="21" fill="#31A8FF">Ps</text></svg>Photoshop</span></div>
+          <a class="btn btn-primary" href="https://www.behance.net/gallery/252633525/INFRATECH-INSIGHTS" target="_blank" rel="noopener" data-magnetic>View case study <span class="arrow">↗</span></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Full collection -->
+    <div class="section-head collection-head" data-reveal>
+      <h3 class="collection-title">All Collection <span>12 projects</span></h3>
+      <div class="filters" role="tablist" aria-label="Filter projects">
+        <button class="active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button data-filter="branding" role="tab" aria-selected="false">Branding</button>
+        <button data-filter="packaging" role="tab" aria-selected="false">Packaging</button>
+        <button data-filter="ui" role="tab" aria-selected="false">UI Design</button>
+        <button data-filter="marketing" role="tab" aria-selected="false">Marketing &amp; Print</button>
+      </div>
+    </div>
+
+    <div class="grid" data-stagger="0.08" data-cols="4">
+      <a class="card" data-cat="branding" data-cursor="View" href="https://www.behance.net/gallery/252627231/Cantellat-Brand-Book" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/cantellat-brand-book.jpg" alt="Cantellat brand book" loading="lazy"></div>
+        <div class="meta"><h3>Cantellat Brand Book</h3><p>Brand identity · Cantellat Solutions</p></div>
+      </a>
+
+      <a class="card" data-cat="packaging" data-cursor="View" href="https://www.behance.net/gallery/249132693/MILLET-BANK" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/millet-bank.png" alt="Millet Bank branding and packaging" loading="lazy"></div>
+        <div class="meta"><h3>Millet Bank</h3><p>Brand identity &amp; packaging</p></div>
+      </a>
+
+      <a class="card" data-cat="branding" data-cursor="View" href="https://www.behance.net/gallery/249272207/Spryple" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/spryple.png" alt="Spryple brand and marketing designs" loading="lazy"></div>
+        <div class="meta"><h3>Spryple</h3><p>Booth design &amp; social creatives</p></div>
+      </a>
+
+      <a class="card" data-cat="branding" data-cursor="View" href="https://www.behance.net/gallery/252633525/INFRATECH-INSIGHTS" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/infratech-brand.jpg" alt="Infratech Insights brand identity guidelines" loading="lazy"></div>
+        <div class="meta"><h3>Infratech Insights</h3><p>Brand identity guidelines</p></div>
+      </a>
+
+      <a class="card" data-cat="marketing" data-cursor="View" href="https://www.behance.net/gallery/252682827/Infratech-Magazine-Print-Editorial-Desig" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/infratech-magazine.png" alt="Infratech magazine cover" loading="lazy"></div>
+        <div class="meta"><h3>Infratech Magazine</h3><p>Print &amp; editorial design</p></div>
+      </a>
+
+      <a class="card" data-cat="ui" data-cursor="View" href="https://www.behance.net/gallery/249265645/500apps-Mantra" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/500apps-mantra.png" alt="500apps UI and illustration work" loading="lazy"></div>
+        <div class="meta"><h3>500apps Works</h3><p>UI assets &amp; illustrations · Mantra</p></div>
+      </a>
+
+      <a class="card" data-cat="branding" data-cursor="View" href="https://www.behance.net/gallery/249137297/CANTELLAT" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/cantellat-design-suite.png" alt="Cantellat design suite stationery" loading="lazy"></div>
+        <div class="meta"><h3>Cantellat Design Suite</h3><p>Stationery &amp; brand collateral</p></div>
+      </a>
+
+      <a class="card" data-cat="branding" data-cursor="View" href="https://www.behance.net/gallery/254830737/Cantellat-Rise" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/cantellat-rise.jpg" alt="Cantellat Rise brand guidelines" loading="lazy"></div>
+        <div class="meta"><h3>Cantellat Rise</h3><p>Brand guidelines</p></div>
+      </a>
+
+      <a class="card" data-cat="packaging" data-cursor="View" href="https://www.behance.net/gallery/249078243/KRAFT-BAGS-Eco-Desk-Bag-Concept" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/kraft-bags.jpg" alt="Kraft Bags eco desk and bag concept" loading="lazy"></div>
+        <div class="meta"><h3>Kraft Bags</h3><p>Eco product concept &amp; campaign</p></div>
+      </a>
+
+      <a class="card" data-cat="marketing" data-cursor="View" href="https://www.behance.net/gallery/252678783/Professional-LinkedIn-Creatives" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/linkedin-carousel.png" alt="LinkedIn carousel designs" loading="lazy"></div>
+        <div class="meta"><h3>LinkedIn Carousels</h3><p>Social media · Cantellat</p></div>
+      </a>
+
+      <a class="card" data-cat="marketing" data-cursor="View" href="https://www.behance.net/gallery/252629783/Hiring-Ads" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/servcrust-hiring.png" alt="ServCrust hiring post designs" loading="lazy"></div>
+        <div class="meta"><h3>ServCrust Hiring Posts</h3><p>Recruitment campaign</p></div>
+      </a>
+
+      <a class="card" data-cat="marketing" data-cursor="View" href="https://www.behance.net/gallery/252632915/3D-Illustrations-of-Instagram-Carousel" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/3d-illustration.jpg" alt="3D character illustration for Instagram" loading="lazy"></div>
+        <div class="meta"><h3>3D Illustrations</h3><p>Instagram carousel</p></div>
+      </a>
+    </div>
+
+    <p class="more" data-reveal><a href="https://www.behance.net/doddavinod9898" target="_blank" rel="noopener" class="btn btn-glass" data-magnetic>View all projects on Behance <span class="arrow">↗</span></a></p>
+  </section>
+
+  <!-- ===== 05 · JOURNEY ===== -->
+  <section id="about" class="section about chapter">
+    <div class="about-intro" data-reveal>
+      <span class="kicker">05 — The journey</span>
+      <h2 data-split>Design that means business.</h2>
+      <p class="big">I translate business goals into clear, usable visuals, from brand systems to the screens people tap every day.</p>
+    </div>
+    <div>
+      <p data-reveal><strong class="edu">I hold a Bachelor of Fine Arts in Design &amp; Applied Arts from Osmania University</strong>, which gave me a strong grounding in typography, layout and visual storytelling. Today I design for three client brands at once (ServCrust, InfraTech Insights and Cantellat Solutions), balancing product UI with brand identity and campaign work.</p>
+
+      <ul class="stats" data-stagger="0.1" data-cols="3">
+        <li class="stat glass"><strong data-count="4.5" data-decimals="1"><span class="num">4.5</span><sup>+</sup></strong><span>Years of professional experience</span></li>
+        <li class="stat glass"><strong data-count="7"><span class="num">7</span></strong><span>Companies worked with</span></li>
+        <li class="stat glass"><strong data-count="18"><span class="num">18</span></strong><span>Projects completed &amp; published</span></li>
+      </ul>
+
+      <h3 class="tools-title" data-reveal>Tools I use</h3>
+      <ul class="tools-list" data-stagger="0.05" data-cols="7">
+        <li>
+          <svg viewBox="0 0 38 57" aria-hidden="true"><path fill="#1ABCFE" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0ACF83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/><path fill="#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg>
+          <span>Figma</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#001E36"/><text x="24" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="21" fill="#31A8FF">Ps</text></svg>
+          <span>Photoshop</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#330000"/><text x="24" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="21" fill="#FF9A00">Ai</text></svg>
+          <span>Illustrator</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#49021F"/><text x="24" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="21" fill="#FF3366">Id</text></svg>
+          <span>InDesign</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="9" fill="#00005B"/><text x="24" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="21" fill="#9999FF">Ae</text></svg>
+          <span>After Effects</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="canva-g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#00C4CC"/><stop offset=".55" stop-color="#5A32FA"/><stop offset="1" stop-color="#7D2AE8"/></linearGradient></defs><circle cx="24" cy="24" r="24" fill="url(#canva-g)"/><text x="23" y="33" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="26" fill="#fff">C</text></svg>
+          <span>Canva</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 74 74" aria-hidden="true"><rect width="74" height="74" rx="16" fill="#F5F6F7"/><g transform="translate(13 13) scale(.65)"><path d="M44.4004 11.5112L37 29.6566L29.6033 11.5112H14.8024L0.00156771 64.1335C-0.196825 64.1335 18.5008 64.1335 18.5008 64.1335L37 40.543L55.4992 64.1335C55.4992 64.1335 74.1968 64.1335 73.9984 64.1335L59.2013 11.5112H44.4004Z" fill="#000"/></g></svg>
+          <span>Magnific</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div data-reveal>
+      <span class="kicker">Where I've worked</span>
+      <h2 data-split>Experience</h2>
+    </div>
+    <ol class="timeline" data-stagger="0.07" data-cols="7">
+      <li class="job glass">
+        <a class="logo-box" href="https://www.cantellat.com/cantellat-rise.html" target="_blank" rel="noopener" aria-label="Cantellat Rise website"><img src="images/logos/cantellat-mark.svg" alt="" loading="lazy"></a>
+        <div><h3><a class="co" href="https://www.cantellat.com/cantellat-rise.html" target="_blank" rel="noopener">Cantellat Rise <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Designer</span></p></div>
+        <span class="when now">Aug 2026 – Present</span>
+      </li>
+      <li class="job glass">
+        <a class="logo-box" href="https://www.infratechinsights.com" target="_blank" rel="noopener" aria-label="InfraTech Insights website"><img src="images/logos/infratech-icon.png" alt="" loading="lazy"></a>
+        <div><h3><a class="co" href="https://www.infratechinsights.com" target="_blank" rel="noopener">InfraTech Insights <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Designer</span> · Social media, marketing materials, presentations and campaign assets.</p></div>
+        <span class="when now">Jul 2026 – Present</span>
+      </li>
+      <li class="job glass">
+        <a class="logo-box" href="https://www.cantellat.com" target="_blank" rel="noopener" aria-label="Cantellat Solutions website"><img src="images/logos/cantellat-mark.svg" alt="" loading="lazy"></a>
+        <div><h3><a class="co" href="https://www.cantellat.com" target="_blank" rel="noopener">Cantellat Solutions <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Designer</span> · Digital and print design aligned with brand identity.</p></div>
+        <span class="when now">Jun 2026 – Present</span>
+      </li>
+      <li class="job glass">
+        <a class="logo-box" href="https://www.servcrust.com" target="_blank" rel="noopener" aria-label="ServCrust website"><img src="images/logos/servcrust-icon.png" alt="" loading="lazy"></a>
+        <div><h3><a class="co" href="https://www.servcrust.com" target="_blank" rel="noopener">ServCrust <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Designer</span> · End-to-end creative and explainer video scripts for a construction e-commerce platform.</p></div>
+        <span class="when now">Sep 2023 – Present</span>
+      </li>
+      <li class="job glass">
+        <a class="logo-box" href="https://500apps.com" target="_blank" rel="noopener" aria-label="500apps website"><img src="images/logos/500apps-mark.svg" alt="" loading="lazy"></a>
+        <div><h3><a class="co" href="https://500apps.com" target="_blank" rel="noopener">500apps by Mantra <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Designer</span> · UI assets, vector illustration and GIF animation for a multi-product platform.</p></div>
+        <span class="when">Jun 2022 – Apr 2023</span>
+      </li>
+      <li class="job glass">
+        <a class="logo-box" href="https://sismos-solutions.com" target="_blank" rel="noopener" aria-label="Sismos Solutions website"><img src="images/logos/sismos-mark.png" alt="" loading="lazy"></a>
+        <div><h3><a class="co" href="https://sismos-solutions.com" target="_blank" rel="noopener">Sismos Solutions <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Design Artist</span> · Social posts, brochures and posters for a US-based IT recruitment company.</p></div>
+        <span class="when">Jan 2022 – Jul 2022</span>
+      </li>
+      <li class="job glass">
+        <a class="logo-box" href="https://milletbank.in" target="_blank" rel="noopener" aria-label="Milletbank website"><img src="images/logos/milletbank.png" alt="" loading="lazy"></a>
+        <div><h3><a class="co" href="https://milletbank.in" target="_blank" rel="noopener">Milletbank <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Designer (Intern)</span> · Posters, social creatives, ads and packaging design.</p></div>
+        <span class="when">Oct 2021 – Jan 2022</span>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ===== 06 · CONTACT ===== -->
+  <section class="cta-band chapter" id="contact" data-reveal>
+    <div class="hero-bg dark" aria-hidden="true">
+      <div class="float ring"></div>
+      <div class="float sq"></div>
+      <div class="float swatches"><i></i><i></i><i></i></div>
+      <div class="float tri"></div>
+    </div>
+    <h2 data-split>Let's create something<br><em>great together.</em></h2>
+    <p>Turning ideas into impactful visual experiences. I'm open to full-time opportunities and freelance collaborations in Graphic Design, Branding, Visual Communication, and Digital Marketing Design.</p>
+    <div class="cta-row">
+      <a href="https://wa.me/918121512352" target="_blank" rel="noopener" class="btn btn-wa btn-xl" data-magnetic>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a href="files/Dodda-Vinod-Resume.pdf" class="btn btn-glass" download data-magnetic>Download résumé <span class="arrow">↓</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Dodda Vinod. Designed with care.</p>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
