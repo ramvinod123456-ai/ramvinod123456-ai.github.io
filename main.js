@@ -274,24 +274,52 @@
     else { fromScroll(); addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); }
   }
 
-  // ---- Experience: the last cards stack on top of each other as you scroll.
-  // Each card that gets covered eases back slightly, like a deck. ----
-  const stack = [...document.querySelectorAll('.job.stack')];
-  if (stack.length && !reduceMotion) {
-    let queued = false;
-    const deck = () => {
-      queued = false;
-      const rects = stack.map(c => c.getBoundingClientRect());
-      stack.forEach((card, i) => {
-        let depth = 0;                             // 0 = uncovered, 1 per card lying on top of it
-        for (let k = i + 1; k < stack.length; k++) {
-          depth += Math.min(1, Math.max(0, (rects[i].bottom - rects[k].top) / rects[i].height));
-        }
-        card.style.setProperty('--depth', depth.toFixed(3));
-      });
+  // ---- Experience deck: 500apps, Sismos and Milletbank stay in the list,
+  // right under the card above. As they scroll up the screen, Sismos glides
+  // onto 500apps, then Milletbank onto both. Covered cards ease back. ----
+  const deckEl = document.querySelector('[data-deck]');
+  if (deckEl && !reduceMotion) {
+    const cards = [...deckEl.querySelectorAll('.deck-card')];
+    const GAP = 12, OFF = 16;                       // list gap, and how much of each covered card peeks out
+    const ease = t => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+    const clamp01 = v => Math.min(1, Math.max(0, v));
+    let nat = [], fin = [], hs = [], sh = 0, queued = false;
+
+    const measure = () => {
+      deckEl.classList.remove('deck-on');           // read the cards' natural list positions first
+      hs = cards.map(c => c.offsetHeight);
+      nat = []; let y = 0;
+      hs.forEach(h => { nat.push(y); y += h + GAP; });
+      sh = y - GAP;
+      fin = cards.map((_, i) => i * OFF);           // cards land on top of 500apps, each peeking 16px
+      deckEl.style.setProperty('--sh', sh + 'px');
+      deckEl.classList.add('deck-on');
+      paint();
     };
-    const req = () => { if (!queued) { queued = true; requestAnimationFrame(deck); } };
-    deck(); addEventListener('scroll', req, { passive: true }); addEventListener('resize', req);
+    const paint = () => {
+      queued = false;
+      // starts when the deck's top is 80% down the screen, done at 35%
+      const p = clamp01((innerHeight * 0.8 - deckEl.getBoundingClientRect().top) / (innerHeight * 0.45));
+      const t = [ease(clamp01(p / 0.5)), ease(clamp01((p - 0.5) / 0.5))];  // card 2 arrives, then card 3
+      const move = [0, t[0], t[1]];
+      let bottom = 0;
+      cards.forEach((c, i) => {
+        const covered = t.slice(i).reduce((a, b) => a + b, 0);            // cards now lying on top of this one
+        const y = nat[i] + (fin[i] - nat[i]) * move[i];
+        bottom = Math.max(bottom, y + hs[i]);
+        c.style.setProperty('--y', y.toFixed(1) + 'px');
+        c.style.setProperty('--s', (1 - 0.045 * covered).toFixed(4));
+        c.style.setProperty('--b', (1 - 0.05 * covered).toFixed(4));
+      });
+      // the list closes up under the deck as it forms, so no empty gap is left
+      deckEl.style.setProperty('--stage-h', bottom.toFixed(1) + 'px');
+    };
+    const req = () => { if (!queued) { queued = true; requestAnimationFrame(paint); } };
+    let rt; const onResize = () => { clearTimeout(rt); rt = setTimeout(measure, 120); };
+    measure();
+    addEventListener('load', measure);              // fonts and logos can change card heights
+    addEventListener('scroll', req, { passive: true });
+    addEventListener('resize', onResize);
   }
 
   // ---- Page transitions between the site's own pages ----
