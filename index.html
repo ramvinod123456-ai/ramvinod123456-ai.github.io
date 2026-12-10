@@ -8,6 +8,11 @@
 
 <meta name="description" content="Dodda Vinod, graphic designer in Hyderabad, India, with 4.5+ years of experience across branding, marketing creative and UI design.">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#F4F1EA">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vinod Designs">
 <meta property="og:title" content="Dodda Vinod — Graphic Designer">
@@ -35,7 +40,7 @@
     <a href="#work">Work</a>
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
-    <a href="contact.html" class="nav-cta">Let's talk</a>
+    <a href="contact.html" class="nav-cta">Let's talk <span class="cta-go" aria-hidden="true">→</span></a>
   </nav>
 </header>
 
@@ -312,15 +317,18 @@
 
   <!-- ===== 05 · JOURNEY ===== -->
   <section id="about" class="section about chapter">
-    <div class="about-intro" data-reveal>
+    <!-- Photo on the left (stays in view), story and numbers on the right -->
+    <div class="about-photo" data-reveal>
       <figure class="portrait">
         <img src="images/dodda-vinod.webp" alt="Portrait of Dodda Vinod" width="1024" height="1024" loading="lazy">
         <figcaption class="portrait-tag glass"><span class="dot"></span> Dodda Vinod · Graphic Designer</figcaption>
       </figure>
-      <h2 data-split>Design that means business.</h2>
-      <p class="big">I translate business goals into clear, usable visuals, from brand systems to the screens people tap every day.</p>
     </div>
-    <div>
+    <div class="about-body">
+      <div class="about-intro" data-reveal>
+        <h2 data-split>Design that means business.</h2>
+        <p class="big">I translate business goals into clear, usable visuals, from brand systems to the screens people tap every day.</p>
+      </div>
       <p data-reveal><strong class="edu">I hold a Bachelor of Fine Arts in Design &amp; Applied Arts from Osmania University</strong>, which gave me a strong grounding in typography, layout and visual storytelling. Today I design for three client brands at once (ServCrust, InfraTech Insights and Cantellat Solutions), balancing product UI with brand identity and campaign work.</p>
 
       <ul class="stats" data-stagger="0.1" data-cols="3">
@@ -389,21 +397,22 @@
         <div><h3><a class="co" href="https://www.servcrust.com" target="_blank" rel="noopener">ServCrust <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Designer</span> · End-to-end creative and explainer video scripts for a construction e-commerce platform.</p></div>
         <span class="when now">Sep 2023 – Present</span>
       </li>
-      <li class="job glass">
+      <li class="job glass stack" style="--i:0">
         <a class="logo-box" href="https://500apps.com" target="_blank" rel="noopener" aria-label="500apps website"><img src="images/logos/500apps-mark.svg" alt="" loading="lazy"></a>
         <div><h3><a class="co" href="https://500apps.com" target="_blank" rel="noopener">500apps by Mantra <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Designer</span> · UI assets, vector illustration and GIF animation for a multi-product platform.</p></div>
         <span class="when">Jun 2022 – Apr 2023</span>
       </li>
-      <li class="job glass">
+      <li class="job glass stack" style="--i:1">
         <a class="logo-box" href="https://sismos-solutions.com" target="_blank" rel="noopener" aria-label="Sismos Solutions website"><img src="images/logos/sismos-mark.png" alt="" loading="lazy"></a>
         <div><h3><a class="co" href="https://sismos-solutions.com" target="_blank" rel="noopener">Sismos Solutions <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Design Artist</span> · Social posts, brochures and posters for a US-based IT recruitment company.</p></div>
         <span class="when">Jan 2022 – Jul 2022</span>
       </li>
-      <li class="job glass">
+      <li class="job glass stack" style="--i:2">
         <a class="logo-box" href="https://milletbank.in" target="_blank" rel="noopener" aria-label="Milletbank website"><img src="images/logos/milletbank.png" alt="" loading="lazy"></a>
         <div><h3><a class="co" href="https://milletbank.in" target="_blank" rel="noopener">Milletbank <span aria-hidden="true">↗</span></a></h3><p><span class="role">Graphic Designer (Intern)</span> · Posters, social creatives, ads and packaging design.</p></div>
         <span class="when">Oct 2021 – Jan 2022</span>
       </li>
+      <li class="stack-room" aria-hidden="true"></li>
     </ol>
   </section>
 
@@ -429,7 +438,7 @@
 </main>
 
 <footer class="footer">
-  <p>© 2026 Dodda Vinod. Designed with care.</p>
+  <p>@2027 Vinod Designs.</p>
   <a href="#top">Back to top ↑</a>
 </footer>
 

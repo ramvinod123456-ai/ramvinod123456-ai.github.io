@@ -237,32 +237,61 @@
     });
   }
 
-  // ---- "How I work": the light walks through the four steps; hover, tap or
-  // focus a step to jump to it (auto-play pauses while you're on one) ----
+  // ---- "How I work": scroll-driven. As the section moves up the screen the
+  // light travels along the track and each step lights up in turn. Hover,
+  // tap or focus a step to jump to it; scrolling takes over again. ----
   const flow = document.querySelector('[data-flow]');
   if (flow) {
     const steps = [...flow.querySelectorAll('.step')];
-    let active = 0, timer = null, hold = false;
-    const setStep = i => {
-      active = i;
-      flow.style.setProperty('--a', i);
+    const last = steps.length - 1;
+    let hold = false, ticking = false;
+    const paint = pos => {                       // pos: 0 … last (can be fractional)
+      flow.style.setProperty('--a', pos.toFixed(3));
+      const i = Math.round(pos);
       steps.forEach((s, j) => { s.classList.toggle('active', j === i); s.classList.toggle('done', j < i); });
     };
-    const play = () => { if (reduceMotion || timer) return; timer = setInterval(() => { if (!hold) setStep((active + 1) % steps.length); }, 2600); };
-    const stop = () => { clearInterval(timer); timer = null; };
+    const fromScroll = () => {
+      ticking = false;
+      if (hold) return;
+      const r = flow.getBoundingClientRect(), vh = innerHeight;
+      // starts when the steps sit at 85% of the screen, finishes at 35%
+      const p = Math.min(1, Math.max(0, (vh * 0.85 - r.top) / (vh * 0.5)));
+      paint(p * last);
+    };
+    const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(fromScroll); } };
     steps.forEach((s, i) => {
-      s.addEventListener('mouseenter', () => { hold = true; setStep(i); });
-      s.addEventListener('mouseleave', () => { hold = false; });
-      s.addEventListener('focus', () => { hold = true; setStep(i); });
-      s.addEventListener('blur', () => { hold = false; });
-      s.addEventListener('click', () => setStep(i));
+      s.addEventListener('mouseenter', () => { hold = true; flow.classList.add('jump'); paint(i); });
+      s.addEventListener('mouseleave', () => { hold = false; flow.classList.remove('jump'); fromScroll(); });
+      s.addEventListener('focus', () => { hold = true; flow.classList.add('jump'); paint(i); });
+      s.addEventListener('blur', () => { hold = false; flow.classList.remove('jump'); fromScroll(); });
+      s.addEventListener('click', () => paint(i));
       s.addEventListener('keydown', e => {
-        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); steps[(i + 1) % steps.length].focus(); }
-        if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); steps[(i + steps.length - 1) % steps.length].focus(); }
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); steps[Math.min(last, i + 1)].focus(); }
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); steps[Math.max(0, i - 1)].focus(); }
       });
     });
-    setStep(0);
-    new IntersectionObserver(([e]) => (e.isIntersecting ? play() : stop()), { threshold: 0.3 }).observe(flow);
+    if (reduceMotion) paint(last);
+    else { fromScroll(); addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); }
+  }
+
+  // ---- Experience: the last cards stack on top of each other as you scroll.
+  // Each card that gets covered eases back slightly, like a deck. ----
+  const stack = [...document.querySelectorAll('.job.stack')];
+  if (stack.length && !reduceMotion) {
+    let queued = false;
+    const deck = () => {
+      queued = false;
+      const rects = stack.map(c => c.getBoundingClientRect());
+      stack.forEach((card, i) => {
+        let depth = 0;                             // 0 = uncovered, 1 per card lying on top of it
+        for (let k = i + 1; k < stack.length; k++) {
+          depth += Math.min(1, Math.max(0, (rects[i].bottom - rects[k].top) / rects[i].height));
+        }
+        card.style.setProperty('--depth', depth.toFixed(3));
+      });
+    };
+    const req = () => { if (!queued) { queued = true; requestAnimationFrame(deck); } };
+    deck(); addEventListener('scroll', req, { passive: true }); addEventListener('resize', req);
   }
 
   // ---- Page transitions between the site's own pages ----
